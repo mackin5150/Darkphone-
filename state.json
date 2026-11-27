@@ -1,0 +1,35 @@
+{
+ "beacons": {
+  "testbeacon-1795764500": {
+   "host": {
+    "hostname": "phone-test",
+    "os": "android",
+    "arch": "arm64",
+    "user": "root"
+   },
+   "checks": 1,
+   "last_seen": 1795764500.4757376,
+   "first_seen": 1795764500.4757376
+  },
+  "extbeacon-1795765032": {
+   "host": {
+    "hostname": "ext-verify",
+    "os": "linux",
+    "arch": "x86_64"
+   },
+   "checks": 1,
+   "last_seen": 1795765032.1844206,
+   "first_seen": 1795765032.1844206
+  }
+ },
+ "pending": {
+  "testbeacon-1795764500": [],
+  "extbeacon-1795765032": [
+   {
+    "id": 1795765032199,
+    "type": "exec",
+    "cmd": "uname -a"
+   }
+  ]
+ }
+}
